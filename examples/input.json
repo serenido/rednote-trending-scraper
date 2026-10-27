@@ -1,0 +1,9 @@
+{
+  "maxNotes": 100,
+  "keywords": [
+    "咖啡",
+    "探店"
+  ],
+  "minLikes": 1000,
+  "publishedWithinDays": 30
+}
