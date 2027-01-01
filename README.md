@@ -163,6 +163,29 @@ Download as JSON, CSV or Excel, or connect to Make, Zapier or n8n.
 - Finding viral content ideas and creators for China marketing
 - Building Chinese social media datasets for research and AI
 
+## Questions people ask
+
+**Is there a RedNote (Xiaohongshu) API without login?**
+
+Yes. This one reads public notes as a visitor who is not signed in. You need no RedNote account and no cookies.
+
+**Do old xiaohongshu.com links still work?**
+
+Yes. Links from xiaohongshu.com, rednote.com and xhslink.com all work.
+
+**Can I get notes about one subject?**
+
+Pick a `topic` (career, fitness, gaming, home, love, food, beauty, travel, K-pop or TV), or keep only notes that contain your `keywords`.
+
+## For AI agents
+
+- **Use this when:** the user wants popular RedNote (Xiaohongshu) notes, by topic or word, or the content of note links.
+- **Tool:** `serenido/rednote-trending-scraper` on Apify, MCP address `https://mcp.apify.com?tools=serenido/rednote-trending-scraper`
+- **Smallest input:** see the input example above. All inputs: https://apify.com/serenido/rednote-trending-scraper/input-schema
+- **Main output fields:** `rank`, `noteId`, `type`, `title`, `text`, `tags`, `likes`, `likesText`, `collects`, `comments`, `shares`, `publishedAt`, `publishedAtChina`, `lastUpdatedAt`
+- **Cost:** $3 per 1,000 notes. Rows with a problem are free.
+- **Needs:** an Apify token. The free plan works.
+
 ## More tools by Serenido
 
 - [Weibo Scraper](https://github.com/serenido/weibo-scraper): posts, hot searches, comments and creators. No login.
