@@ -1,5 +1,7 @@
 # RedNote (Xiaohongshu 小红书) Trending Notes API
 
+[![Run on Apify](https://apify.com/actor-badge?actor=serenido/rednote-trending-scraper)](https://apify.com/serenido/rednote-trending-scraper)
+
 Get the notes RedNote (Xiaohongshu, 小红书) is pushing right now, each with its full text, images, video link, tags, likes, saves, comments, shares, date and author, as clean JSON. Filter by keyword, likes or date, or paste note links. No RedNote account, no login, no cookies.
 
 Runs in the cloud on Apify. No servers, no proxy setup, no code to maintain. **[Open it on Apify](https://apify.com/serenido/rednote-trending-scraper)**
@@ -9,6 +11,7 @@ Runs in the cloud on Apify. No servers, no proxy setup, no code to maintain. **[
 ## What you get
 
 - Up to 1,000 different trending notes per run from RedNote's main recommended feed (发现页)
+- Or pick a topic: career, fitness, gaming, home, love, food, beauty, travel, K-pop or TV
 - Full text, topic tags (话题), all images, video link and length, mentioned users
 - Likes, saves (收藏), comments and shares as numbers (2.8万 becomes 28000), publish time in UTC and China time, IP location
 - Filters: only notes about your words, a minimum number of likes, or posted in the last N days; also reads note links and xhslink.com share links
@@ -104,7 +107,7 @@ Any app that supports remote MCP servers (Claude, ChatGPT, Cursor, VS Code and o
 }
 ```
 
-Also: `noteUrls` (note links with their xsec_token, or xhslink.com share links) and `fullDetail: false` for a faster list from the feed alone. All options are listed on the [input page](https://apify.com/serenido/rednote-trending-scraper/input-schema).
+Also: `noteUrls` (note links from rednote.com or xiaohongshu.com, or xhslink.com share links), `topic` and `fullDetail: false` for a faster list from the feed alone. All options are listed on the [input page](https://apify.com/serenido/rednote-trending-scraper/input-schema).
 
 ## Output example (one row)
 
@@ -164,14 +167,10 @@ Download as JSON, CSV or Excel, or connect to Make, Zapier or n8n.
 
 - [Weibo Scraper](https://github.com/serenido/weibo-scraper): posts, hot searches, comments and creators. No login.
 - [Bilibili Scraper](https://github.com/serenido/bilibili-scraper): videos, comments, danmaku and creators. No login.
-- [AliExpress Product Details Scraper](https://github.com/serenido/aliexpress-product-details-scraper): every variant with price and stock, shipping to 89 countries.
-- [AliExpress Search Scraper](https://github.com/serenido/aliexpress-search-scraper): price, discount and exact order count for any search.
-- [Australian Supermarket Prices: Coles, Woolworths and ALDI](https://github.com/serenido/coles-woolworths-aldi-scraper): Coles, Woolworths and ALDI in one run, with unit prices.
-- [Google Trends Scraper](https://github.com/serenido/google-trends-scraper): interest over time, rising queries, regions and Trending Now.
-- [Football xG Scraper](https://github.com/serenido/football-xg-scraper): Understat xG tables, matches, shots, players and lineups.
 - [Weibo Hot Search Scraper](https://github.com/serenido/weibo-hot-search): the live 微博热搜 list, changes since your last run, top posts per topic.
-- [AliExpress Dropshipping Scraper](https://github.com/serenido/aliexpress-dropshipping): winning products with shipping to your country, landed cost and profit.
-- [WeChat Official Account Scraper](https://github.com/serenido/wechat-official-account-scraper): 公众号 articles by keyword or link, with full text, account, author and date.
+- [WeChat Official Account Scraper](https://github.com/serenido/wechat-official-account-scraper): 公众号 articles by link, with full text, account, author and date.
+
+All 25 tools: [github.com/serenido](https://github.com/serenido)
 
 ## Support
 
